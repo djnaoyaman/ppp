@@ -38,7 +38,7 @@
         "<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"icon-192.png?v=2026-09-20\">",
         "<link rel=\"icon\" type=\"image/png\" sizes=\"512x512\" href=\"icon-512.png?v=2026-09-20\">"
       ],
-      "body_sha256": "8b439413a6e5ea6b28eb574bd3a168b1ebc9905024c9ce4e78b95d059a00abdd",
+      "body_sha256": "1dac0b6aa9443ad4d48804ae2bdf9a137c7169f75b4e0c533da7c135770eead8",
       "footer_update": "最終更新：2026-11-01（404ページの検索設定）"
     },
     "index.html": {
@@ -81,7 +81,7 @@
         "<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"icon-192.png?v=2026-09-20\">",
         "<link rel=\"icon\" type=\"image/png\" sizes=\"512x512\" href=\"icon-512.png?v=2026-09-20\">"
       ],
-      "body_sha256": "3ddfb85102a5017c06d7a921b98a5229c2beb26c26c5d01379da91c2698d9397",
+      "body_sha256": "c5e81806d3bdf65835ee1270fb28df81bc03716207fef780ee286d6f4c39ff44",
       "footer_update": "最終更新：2026-10-31（作者情報の整理）"
     },
     "about-ppp.html": {
@@ -125,7 +125,7 @@
         "<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"icon-192.png?v=2026-09-20\">",
         "<link rel=\"icon\" type=\"image/png\" sizes=\"512x512\" href=\"icon-512.png?v=2026-09-20\">"
       ],
-      "body_sha256": "6f3b7684799fd2d184650edba24921b1b624afc101c98a0efd2b28f4fa9674b9",
+      "body_sha256": "20015925a3755eb50e558ed4aafcaa0f9dc7fc8bb71440e238ba58d868770843",
       "footer_update": "最終更新：2026-10-31（作者情報の整理）"
     },
     "timeline.html": {
@@ -161,7 +161,7 @@
         "<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"icon-192.png?v=2026-09-20\">",
         "<link rel=\"icon\" type=\"image/png\" sizes=\"512x512\" href=\"icon-512.png?v=2026-09-20\">"
       ],
-      "body_sha256": "538f1906b93106b12b7ce6f1032e22b29bd7d52fdfe4cb9e2fb27182295fc756",
+      "body_sha256": "52f31f33c9b9080e8071f2b7bf1d3c4d185dfa73e65dcdf9e53cb481e3197600",
       "footer_update": "最終更新：2026-10-31（作者情報の整理）"
     },
     "quiz.html": {
@@ -202,7 +202,7 @@
         "<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"icon-192.png?v=2026-09-20\">",
         "<link rel=\"icon\" type=\"image/png\" sizes=\"512x512\" href=\"icon-512.png?v=2026-09-20\">"
       ],
-      "body_sha256": "de92be77c1ba65f7cb1cee62a2043b87564d557cddf3ff35e4fc22b41e29c7d7",
+      "body_sha256": "6b22847013ee4ba50b8f7b0f37ef0f3a10434fd7a49090eff73a71237a4dac46",
       "footer_update": "最終更新：2026-10-31（作者情報の整理）"
     },
     "about.html": {
@@ -236,7 +236,7 @@
         "<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"icon-192.png?v=2026-09-20\">",
         "<link rel=\"icon\" type=\"image/png\" sizes=\"512x512\" href=\"icon-512.png?v=2026-09-20\">"
       ],
-      "body_sha256": "3a46ce546a068834490a85360e8454d95c9c5c236a829fa04ee1d043299dccaf",
+      "body_sha256": "950a27a6c60bc04d24a1450d5ccfbedad8055dd20d3b18649e88c1d98e6eb6a3",
       "footer_update": "最終更新：2026-10-31（作者情報の整理）"
     },
     "categories/kampo.html": {
@@ -273,7 +273,7 @@
         "<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"../icon-192.png?v=2026-09-20\">",
         "<link rel=\"icon\" type=\"image/png\" sizes=\"512x512\" href=\"../icon-512.png?v=2026-09-20\">"
       ],
-      "body_sha256": "fa12e9effe0b9549fe630895d74777c88fe58d3805c6043d5155088be4c306b0",
+      "body_sha256": "c972a0e0e1de7a47d690d440d15d33f421aa05c8099ffcebca41c6e6e3c732df",
       "footer_update": "最終更新：2026-10-31（作者情報の整理）"
     },
     "categories/standard-care.html": {
@@ -322,7 +322,7 @@
         "<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"../icon-192.png?v=2026-09-20\">",
         "<link rel=\"icon\" type=\"image/png\" sizes=\"512x512\" href=\"../icon-512.png?v=2026-09-20\">"
       ],
-      "body_sha256": "d467bc7150d962507df512d78398326a34587488860d7cdeef028d640b6d0ee4",
+      "body_sha256": "a1d7ae15b6995a495f42ba45157e830146c6e9837c0b6082dbb01067906e8825",
       "footer_update": "最終更新：2026-10-31（作者情報の整理）"
     },
     "categories/complementary.html": {
@@ -360,7 +360,7 @@
         "<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"../icon-192.png?v=2026-09-20\">",
         "<link rel=\"icon\" type=\"image/png\" sizes=\"512x512\" href=\"../icon-512.png?v=2026-09-20\">"
       ],
-      "body_sha256": "de5542e7f026ee4b2007c02715bc6fe7ff294e919977ea6e4dad36760fce871a",
+      "body_sha256": "3a77de98c290af91dbc18747e5f17a2e68ea8fc383c600b4a430a06b0a8d67c9",
       "footer_update": "最終更新：2026-10-31（作者情報の整理）"
     },
     "categories/advanced.html": {
@@ -397,7 +397,7 @@
         "<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"../icon-192.png?v=2026-09-20\">",
         "<link rel=\"icon\" type=\"image/png\" sizes=\"512x512\" href=\"../icon-512.png?v=2026-09-20\">"
       ],
-      "body_sha256": "8884e27d214be1787fce973955fd0a3533ee29aaddba617aa4b3cfd112c4b473",
+      "body_sha256": "025bea31e4361af5a367adff5c92ded7667613b7fe2446157b0b747c6e1b4859",
       "footer_update": "最終更新：2026-10-31（作者情報の整理）"
     },
     "categories/cause-removal.html": {
@@ -436,7 +436,7 @@
         "<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"../icon-192.png?v=2026-09-20\">",
         "<link rel=\"icon\" type=\"image/png\" sizes=\"512x512\" href=\"../icon-512.png?v=2026-09-20\">"
       ],
-      "body_sha256": "649e8b82fd043d53b06089b362b75247291f4f8132ff1878ed0f08551417ca1e",
+      "body_sha256": "8024e36a31dacb5bc0e38ce8d7fd411ab317393909613d8d75f627dfecfe76db",
       "footer_update": "最終更新：2026-10-31（作者情報の整理）"
     },
     "clinics/higuchi-dental.html": {
@@ -470,7 +470,7 @@
       "icons": [
         "<link rel=\"icon\" href=\"../favicon.svg?v=2026-09-20\" type=\"image/svg+xml\">"
       ],
-      "body_sha256": "f9b8dc608a870c0e99cb6de7387abaf8348a878164072bd1620219b9bed709a5",
+      "body_sha256": "57eaf9b1ad8bb92b8de52ff53d153cec749cbb8630d4066f73c94e0858bfb30a",
       "footer_update": "最終更新：2026-10-31（作者情報の整理）"
     },
     "treatments/apheresis.html": {
@@ -512,7 +512,7 @@
         "<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"../icon-192.png?v=2026-09-20\">",
         "<link rel=\"icon\" type=\"image/png\" sizes=\"512x512\" href=\"../icon-512.png?v=2026-09-20\">"
       ],
-      "body_sha256": "ead429dd385f2320a9f9efed8ff05e2ecc3dc1b071666661b7f8c9c9b77e3742",
+      "body_sha256": "93d4856fc4a269fafe0b65a0bafeb9691195164ff7b917a8fb47d8e2d458ec48",
       "footer_update": "最終更新：2026-10-31（作者情報の整理）"
     },
     "treatments/oral-steroid.html": {
@@ -553,7 +553,7 @@
         "<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"../icon-192.png?v=2026-09-20\">",
         "<link rel=\"icon\" type=\"image/png\" sizes=\"512x512\" href=\"../icon-512.png?v=2026-09-20\">"
       ],
-      "body_sha256": "78e609aa28ca9f1fb6f9da2e1f06fc935dc60650fd45754e711af5f6a1a08e72",
+      "body_sha256": "3ce2629177a4c21029acd898f9e558c93b52c354cea30d7c8b844c5aa6abd724",
       "footer_update": "最終更新：2026-10-31（作者情報の整理）"
     },
     "treatments/kampo-jiin.html": {
@@ -593,7 +593,7 @@
         "<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"../icon-192.png?v=2026-09-20\">",
         "<link rel=\"icon\" type=\"image/png\" sizes=\"512x512\" href=\"../icon-512.png?v=2026-09-20\">"
       ],
-      "body_sha256": "ee033fa92598584e7b09bbff21436c27f4aa52b4bbb8d333e97642bec777ffe7",
+      "body_sha256": "da2728a14ef5f7958eee2aa3472a9ed66ef7cc743a7bf990eb97023eedc0e01c",
       "footer_update": "最終更新：2026-10-31（作者情報の整理）"
     },
     "treatments/nsaids.html": {
@@ -634,7 +634,7 @@
         "<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"../icon-192.png?v=2026-09-20\">",
         "<link rel=\"icon\" type=\"image/png\" sizes=\"512x512\" href=\"../icon-512.png?v=2026-09-20\">"
       ],
-      "body_sha256": "f6e269018120c832d2247287fd8f13cd5f4dd092a49bca85ebf9f33e83eed48e",
+      "body_sha256": "3aa2f26e053931f1075d00b9d130979105edd0458c908faa4cd6ed658eac2057",
       "footer_update": "最終更新：2026-10-31（作者情報の整理）"
     },
     "treatments/ibd-comorbidity.html": {
@@ -676,7 +676,7 @@
         "<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"../icon-192.png?v=2026-09-20\">",
         "<link rel=\"icon\" type=\"image/png\" sizes=\"512x512\" href=\"../icon-512.png?v=2026-09-20\">"
       ],
-      "body_sha256": "770884b0ae03b5edd60be99613387f5486626bbf76ac81428f1b32925d63919e",
+      "body_sha256": "f58660d294216ba34d692fbd7110bfb9f213f8501e9c68bf8a6e290d6f285d1d",
       "footer_update": "最終更新：2026-10-31（作者情報の整理）"
     },
     "treatments/dental-focal-infection.html": {
@@ -718,7 +718,7 @@
         "<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"../icon-192.png?v=2026-09-20\">",
         "<link rel=\"icon\" type=\"image/png\" sizes=\"512x512\" href=\"../icon-512.png?v=2026-09-20\">"
       ],
-      "body_sha256": "a1a54c82319335afabfd189472c3ff2bc148aa0ec0693525313b9c3c80d08137",
+      "body_sha256": "fa0358fb3b958e65acb21a8d46952a41af3ec6a4e3acb98a0cd953b8180ec1ac",
       "footer_update": "最終更新：2026-10-31（作者情報の整理）"
     },
     "treatments/kampo-seinetsu.html": {
@@ -759,7 +759,7 @@
         "<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"../icon-192.png?v=2026-09-20\">",
         "<link rel=\"icon\" type=\"image/png\" sizes=\"512x512\" href=\"../icon-512.png?v=2026-09-20\">"
       ],
-      "body_sha256": "ef56e329656343d67b7e1bb82c6e1ae8e5bc280557cc87f47c31e4447a28dea0",
+      "body_sha256": "c1b28407d86ed7e1dc74c676fe1a6827b576b9d571f902486e4acb95e436dec2",
       "footer_update": "最終更新：2026-10-31（作者情報の整理）"
     },
     "treatments/il23-inhibitor.html": {
@@ -801,7 +801,7 @@
         "<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"../icon-192.png?v=2026-09-20\">",
         "<link rel=\"icon\" type=\"image/png\" sizes=\"512x512\" href=\"../icon-512.png?v=2026-09-20\">"
       ],
-      "body_sha256": "557b6e0cee551a21b7d7420f6f837fed4ae841341db387b2fdf96be14682e09d",
+      "body_sha256": "67a0c08294ff47a7f914e24e989381d7e9f9a5899b1fc97cc3fa7f38ec7c05ac",
       "footer_update": "最終更新：2026-10-31（作者情報の整理）"
     },
     "treatments/topical-combination.html": {
@@ -842,7 +842,7 @@
         "<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"../icon-192.png?v=2026-09-20\">",
         "<link rel=\"icon\" type=\"image/png\" sizes=\"512x512\" href=\"../icon-512.png?v=2026-09-20\">"
       ],
-      "body_sha256": "0984b98be0a9a0f9a0683eb0bef418fdb7eaa931e4ca88bbffefac77d8d8fbae",
+      "body_sha256": "8a642960b130c52621ae879bb05ca8edc367d296be8fb2ec1962a46411cd0d4c",
       "footer_update": "最終更新：2026-10-31（作者情報の整理）"
     },
     "treatments/tnf-inhibitor.html": {
@@ -883,7 +883,7 @@
         "<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"../icon-192.png?v=2026-09-20\">",
         "<link rel=\"icon\" type=\"image/png\" sizes=\"512x512\" href=\"../icon-512.png?v=2026-09-20\">"
       ],
-      "body_sha256": "7524f91cebbaef79f1c9d2c5001efb925974400dc62977c8b86d56034b06818a",
+      "body_sha256": "f44a0a3fad8db4cad0e2054accf564e30e4d49df3629bfe7fcdb9078bae0e846",
       "footer_update": "最終更新：2026-10-31（作者情報の整理）"
     },
     "treatments/moisturizer-barrier.html": {
@@ -924,7 +924,7 @@
         "<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"../icon-192.png?v=2026-09-20\">",
         "<link rel=\"icon\" type=\"image/png\" sizes=\"512x512\" href=\"../icon-512.png?v=2026-09-20\">"
       ],
-      "body_sha256": "feada97af95c51d7245b32145c0ef4cebebec89874f5e357af4050c078beb6d6",
+      "body_sha256": "f7bef769174c3d561f3082c2b7e04ede34d6f9edaedb3be6b2097b0bad82719c",
       "footer_update": "最終更新：2026-10-31（作者情報の整理）"
     },
     "treatments/topical-vitd3.html": {
@@ -966,7 +966,7 @@
         "<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"../icon-192.png?v=2026-09-20\">",
         "<link rel=\"icon\" type=\"image/png\" sizes=\"512x512\" href=\"../icon-512.png?v=2026-09-20\">"
       ],
-      "body_sha256": "676b4ef0f6d45057f8bec24e72684c77aa8061f885900c3ba7abcb7b658ff28b",
+      "body_sha256": "f90069594d738af5952fb8150b999453ee68a08633f0a4612bf8da4979f106cd",
       "footer_update": "最終更新：2026-10-31（作者情報の整理）"
     },
     "treatments/local-injection.html": {
@@ -1007,7 +1007,7 @@
         "<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"../icon-192.png?v=2026-09-20\">",
         "<link rel=\"icon\" type=\"image/png\" sizes=\"512x512\" href=\"../icon-512.png?v=2026-09-20\">"
       ],
-      "body_sha256": "33354a7f2a6ebf1af8dc156a24782829623ffa36774db2b3edeafcac862e6be0",
+      "body_sha256": "6a77f39e7c6805732bf42313f4a5731279f29eaeda6d639e1210120ee2532549",
       "footer_update": "最終更新：2026-10-31（作者情報の整理）"
     },
     "treatments/eat-therapy.html": {
@@ -1048,7 +1048,7 @@
         "<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"../icon-192.png?v=2026-09-20\">",
         "<link rel=\"icon\" type=\"image/png\" sizes=\"512x512\" href=\"../icon-512.png?v=2026-09-20\">"
       ],
-      "body_sha256": "4580f97f873a7e2bbd7dc3617e1cbe0c2acbceefa26fdb3354846e206bc95d19",
+      "body_sha256": "dd18676bb3e056361e5f2eaa943e1cc67cb26c8d4e4cf63f95e027bdb7e0348d",
       "footer_update": "最終更新：2026-10-31（作者情報の整理）"
     },
     "treatments/tonsillectomy.html": {
@@ -1090,7 +1090,7 @@
         "<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"../icon-192.png?v=2026-09-20\">",
         "<link rel=\"icon\" type=\"image/png\" sizes=\"512x512\" href=\"../icon-512.png?v=2026-09-20\">"
       ],
-      "body_sha256": "2792ce584f2cc6d7449611f7ad7bf7d92e0fee72b248e5afcbd3352ff2e54d1c",
+      "body_sha256": "f35dae64c468d43ac46ecc0fa512690ca28968b84412a0b4d6d3131a0c2a397d",
       "footer_update": "最終更新：2026-10-31（作者情報の整理）"
     },
     "treatments/jak-inhibitor.html": {
@@ -1131,7 +1131,7 @@
         "<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"../icon-192.png?v=2026-09-20\">",
         "<link rel=\"icon\" type=\"image/png\" sizes=\"512x512\" href=\"../icon-512.png?v=2026-09-20\">"
       ],
-      "body_sha256": "0f6efb3d6848ab0b354c8468ed01e63e8ae1366ab714ff7bb086a0fc66b0e29c",
+      "body_sha256": "f49d34011eb8bcddd5e1d0e2107f09473f6848fd7f4872072c67409e7d84a606",
       "footer_update": "最終更新：2026-10-31（作者情報の整理）"
     },
     "treatments/etretinate.html": {
@@ -1173,7 +1173,7 @@
         "<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"../icon-192.png?v=2026-09-20\">",
         "<link rel=\"icon\" type=\"image/png\" sizes=\"512x512\" href=\"../icon-512.png?v=2026-09-20\">"
       ],
-      "body_sha256": "c681353a9d5f867a31ea96440f1d9203e03a4bff8ec265e5f0f49a77fe013b01",
+      "body_sha256": "77762df997e5cdabca508dfbd2dd841b4bb060aee1c0317ed5661a3dd778e9f3",
       "footer_update": "最終更新：2026-10-31（作者情報の整理）"
     },
     "treatments/hyperbaric-oxygen.html": {
@@ -1213,7 +1213,7 @@
         "<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"../icon-192.png?v=2026-09-20\">",
         "<link rel=\"icon\" type=\"image/png\" sizes=\"512x512\" href=\"../icon-512.png?v=2026-09-20\">"
       ],
-      "body_sha256": "e0ee985eefb7b13f078cbf77dff5f40d6cb381fe5d25ae78bd2af2d29f2e3bf0",
+      "body_sha256": "9e7a79e584441d95cb6af32b15bacda75bac05aea09e77d943959efb9261eed3",
       "footer_update": "最終更新：2026-10-31（作者情報の整理）"
     },
     "treatments/apremilast.html": {
@@ -1255,7 +1255,7 @@
         "<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"../icon-192.png?v=2026-09-20\">",
         "<link rel=\"icon\" type=\"image/png\" sizes=\"512x512\" href=\"../icon-512.png?v=2026-09-20\">"
       ],
-      "body_sha256": "7af5aed44a09fcffbf8b4fd3f8cae41e91e66f2bfa39491bb45e534614096017",
+      "body_sha256": "1e73eb51a9a713457e5dd33f6b080482ace32fd5a0646b9c059e4f1a6149f779",
       "footer_update": "最終更新：2026-10-31（作者情報の整理）"
     },
     "treatments/nbuvb.html": {
@@ -1296,7 +1296,7 @@
         "<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"../icon-192.png?v=2026-09-20\">",
         "<link rel=\"icon\" type=\"image/png\" sizes=\"512x512\" href=\"../icon-512.png?v=2026-09-20\">"
       ],
-      "body_sha256": "c71336e37ebb4fb7c1b86ea7107ac7dd482080f4c20770a61a70fa881541a2c9",
+      "body_sha256": "6bad0d82713f4e2487628fc5a76fa50549d3b7d2cbb68b69943e075b225e9480",
       "footer_update": "最終更新：2026-10-31（作者情報の整理）"
     },
     "treatments/smoking-cessation.html": {
@@ -1337,7 +1337,7 @@
         "<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"../icon-192.png?v=2026-09-20\">",
         "<link rel=\"icon\" type=\"image/png\" sizes=\"512x512\" href=\"../icon-512.png?v=2026-09-20\">"
       ],
-      "body_sha256": "40db1394b303689564d639fa5dfbda93ea5fda86bd35e68e82914e68c671a753",
+      "body_sha256": "9fe80a1fc40a8cd0416a8927a78ff0eb7d0c7a6998d8e47a78751ed970cf20fe",
       "footer_update": "最終更新：2026-10-31（作者情報の整理）"
     },
     "treatments/kampo-kuoketsu.html": {
@@ -1377,7 +1377,7 @@
         "<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"../icon-192.png?v=2026-09-20\">",
         "<link rel=\"icon\" type=\"image/png\" sizes=\"512x512\" href=\"../icon-512.png?v=2026-09-20\">"
       ],
-      "body_sha256": "5644fcc5e2d4ff6c7d88f02f5950586596d9ffaeaed440762cfeded2dca5b996",
+      "body_sha256": "cd43b9149acd8cb16e8d4a9dac6b2e22d135273e0021a555b7ba0ad7b62a1acb",
       "footer_update": "最終更新：2026-10-31（作者情報の整理）"
     },
     "treatments/excimer.html": {
@@ -1418,7 +1418,7 @@
         "<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"../icon-192.png?v=2026-09-20\">",
         "<link rel=\"icon\" type=\"image/png\" sizes=\"512x512\" href=\"../icon-512.png?v=2026-09-20\">"
       ],
-      "body_sha256": "8a76c1c5b4f091642b1a8bdd46fb1f27ef32a5022d882ccf87d1b8c065dd99bf",
+      "body_sha256": "d2d77c847f0e472b258600f1439e1de67afe1b3854d78a6ea26655e8b89e422c",
       "footer_update": "最終更新：2026-10-31（作者情報の整理）"
     },
     "treatments/topical-steroid.html": {
@@ -1461,7 +1461,7 @@
         "<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"../icon-192.png?v=2026-09-20\">",
         "<link rel=\"icon\" type=\"image/png\" sizes=\"512x512\" href=\"../icon-512.png?v=2026-09-20\">"
       ],
-      "body_sha256": "7bf98a6bc959b6aec0fca37f806fcb6bcfe3d4f405e236673caf5dcc5bc8649a",
+      "body_sha256": "9225a1feb7a772c3d7ee33ed46a0912ba0b410d07332ea66e489a8f568d981a3",
       "footer_update": "最終更新：2026-10-31（作者情報の整理）"
     },
     "treatments/metal-allergy.html": {
@@ -1503,7 +1503,7 @@
         "<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"../icon-192.png?v=2026-09-20\">",
         "<link rel=\"icon\" type=\"image/png\" sizes=\"512x512\" href=\"../icon-512.png?v=2026-09-20\">"
       ],
-      "body_sha256": "cb25bdcc2edf9c3a893c3c49d0ba578752257a9e73ccb9624c16477c9bc0d11b",
+      "body_sha256": "ef9d7c532165807a7fafa8cbe6b8232ca9f422dc79bf61f15366b9cc9aeacf2c",
       "footer_update": "最終更新：2026-10-31（作者情報の整理）"
     },
     "treatments/puva.html": {
@@ -1544,7 +1544,7 @@
         "<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"../icon-192.png?v=2026-09-20\">",
         "<link rel=\"icon\" type=\"image/png\" sizes=\"512x512\" href=\"../icon-512.png?v=2026-09-20\">"
       ],
-      "body_sha256": "8959bcd4116d87f24bf29224537ec219eb597a168919e6ae274fb28043fa84f4",
+      "body_sha256": "b7b1e8852c293dc0f6ecb79cf00e8b37966114e5c5661e8c32f09c6e06659cdd",
       "footer_update": "最終更新：2026-10-31（作者情報の整理）"
     },
     "treatments/il17-inhibitor.html": {
@@ -1585,7 +1585,7 @@
         "<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"../icon-192.png?v=2026-09-20\">",
         "<link rel=\"icon\" type=\"image/png\" sizes=\"512x512\" href=\"../icon-512.png?v=2026-09-20\">"
       ],
-      "body_sha256": "89a875feed432e31dbab345e96c57663766a21ae011bcd776d450d014765e514",
+      "body_sha256": "8ed12774d3d3e810f3f98d0c78284c80f3162f658764911905c456d5c7e509a7",
       "footer_update": "最終更新：2026-10-31（作者情報の整理）"
     },
     "treatments/biotin-oral.html": {
@@ -1627,7 +1627,7 @@
         "<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"../icon-192.png?v=2026-09-20\">",
         "<link rel=\"icon\" type=\"image/png\" sizes=\"512x512\" href=\"../icon-512.png?v=2026-09-20\">"
       ],
-      "body_sha256": "5f868c2443d14bc092fb196881e00e26cc66114978a9bca3e93fb4ae0d2333df",
+      "body_sha256": "17507bdba6d185ac49157feca27cd8ee4c95f86f501de7e3357bff854a36cfb2",
       "footer_update": "最終更新：2026-10-31（作者情報の整理）"
     },
     "treatments/biotin-otc.html": {
@@ -1669,7 +1669,7 @@
         "<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"../icon-192.png?v=2026-09-20\">",
         "<link rel=\"icon\" type=\"image/png\" sizes=\"512x512\" href=\"../icon-512.png?v=2026-09-20\">"
       ],
-      "body_sha256": "d24cf52c48cbd2bdc032ebab596a34129ebe49da2133b6d33b4ff98ca36f8acb",
+      "body_sha256": "3e2983cced117a9f96bb8c242936745c3eb3256750a2cb2b639bf07b38b2b592",
       "footer_update": "最終更新：2026-10-31（作者情報の整理）"
     },
     "treatments/acupuncture.html": {
@@ -1710,7 +1710,7 @@
         "<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"../icon-192.png?v=2026-09-20\">",
         "<link rel=\"icon\" type=\"image/png\" sizes=\"512x512\" href=\"../icon-512.png?v=2026-09-20\">"
       ],
-      "body_sha256": "89418f9b59187cf06e11a3d288a71ac760649d0f843f5da7bd49ef94e23ff237",
+      "body_sha256": "62e974d050fc17c5d523f5479bdc38ec54b334a241d1f1ec9fc3ef85b4785ebd",
       "footer_update": "最終更新：2026-10-31（作者情報の整理）"
     },
     "treatments/cyclosporine.html": {
@@ -1751,7 +1751,7 @@
         "<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"../icon-192.png?v=2026-09-20\">",
         "<link rel=\"icon\" type=\"image/png\" sizes=\"512x512\" href=\"../icon-512.png?v=2026-09-20\">"
       ],
-      "body_sha256": "9ee863d22a6fdffec5b74c1751ca667e363971c1f842d2fdfd9d69223c65dfed",
+      "body_sha256": "fe55da4c24b15ada463393a745361e6ac8e2a62c31058c196a1ec3786d8cfbee",
       "footer_update": "最終更新：2026-10-31（作者情報の整理）"
     },
     "treatments/diet-restriction.html": {
@@ -1792,7 +1792,7 @@
         "<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"../icon-192.png?v=2026-09-20\">",
         "<link rel=\"icon\" type=\"image/png\" sizes=\"512x512\" href=\"../icon-512.png?v=2026-09-20\">"
       ],
-      "body_sha256": "94e4317885a2c60cf33a3d6619b19c16d0920dba5ef077f2a785b3a5d432080c",
+      "body_sha256": "e266a8c95fc57a48e7c955e94b38f6993ccafb42d015230448da6b99da4f885d",
       "footer_update": "最終更新：2026-10-31（作者情報の整理）"
     },
     "treatments/stress-management.html": {
@@ -1832,7 +1832,7 @@
         "<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"../icon-192.png?v=2026-09-20\">",
         "<link rel=\"icon\" type=\"image/png\" sizes=\"512x512\" href=\"../icon-512.png?v=2026-09-20\">"
       ],
-      "body_sha256": "82532d966898780c2309751eb8aa21548c89d7adbe3888e99f8c0017567eb388",
+      "body_sha256": "d1a7540cb866119df7f8c966ae5b0bfa3f6e19d5b90d90cb2f39ea9190cf9989",
       "footer_update": "最終更新：2026-10-31（作者情報の整理）"
     },
     "treatments/gut-care.html": {
@@ -1874,7 +1874,7 @@
         "<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"../icon-192.png?v=2026-09-20\">",
         "<link rel=\"icon\" type=\"image/png\" sizes=\"512x512\" href=\"../icon-512.png?v=2026-09-20\">"
       ],
-      "body_sha256": "a4125353ea427529cc747f394b71ee74909b09ba43b037c2c86dde812dbb3cb1",
+      "body_sha256": "9a99a1463144e2fd31ba5566f42572d843fdc2a379d8af08a4ade3130a7e1e19",
       "footer_update": "最終更新：2026-10-31（作者情報の整理）"
     },
     "treatments/hot-spring.html": {
@@ -1915,7 +1915,7 @@
         "<link rel=\"icon\" type=\"image/png\" sizes=\"192x192\" href=\"../icon-192.png?v=2026-09-20\">",
         "<link rel=\"icon\" type=\"image/png\" sizes=\"512x512\" href=\"../icon-512.png?v=2026-09-20\">"
       ],
-      "body_sha256": "6ab7e2b4f1695d59a6ceedf7a2a83d7caae59e6bc6ab0a3197a4cca29bb2006a",
+      "body_sha256": "aea4dc81d9aa71a913605df7e14c56b5bacba4435f13637e3d4723378f5acd2b",
       "footer_update": "最終更新：2026-10-31（作者情報の整理）"
     }
   }

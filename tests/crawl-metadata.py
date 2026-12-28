@@ -18,6 +18,8 @@ assert p.meta['robots']==['noindex, follow']
 assert p.canonical==['https://djnaoyaman.github.io/ppp/404.html']
 assert 'index.html' in p.links and 'quiz.html' in p.links
 assert '/404.html' not in (ROOT/'sitemap.xml').read_text()
+assert not re.search(r'googletagmanager|google-analytics|visitorbadge|dataLayer|gtag\s*\(|mina\.js|data-mina-settings',s,re.I)
+assert p.meta['referrer']==['no-referrer']
 visible=re.search(r'最終更新：(\d{4}-\d{2}-\d{2})',s)[1]
 assert p.meta['article:modified_time']==[visible]
 schemas=[json.loads(x) for x in re.findall(r'<script type="application/ld\+json">(.*?)</script>',s,re.S)]

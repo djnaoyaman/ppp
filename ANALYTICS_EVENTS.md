@@ -1,12 +1,5 @@
-# Interaction events
+# Article views
 
-GA4 stream: G-W4CTGEX355. Existing page views remain unchanged.
+The MINA integration records one page view per allowed article load after consent. The site ID is `ppp`, and the category is `lifestyle`. The public site root, a generic title and a fixed article identifier replace the actual path and title. No medical information, individual treatment, referrer, query, quiz or link events are sent.
 
-- quiz_start: first accepted answer in a set
-- quiz_complete: all questions have been answered, once per set
-- quiz_restart: reset or reshuffle
-- creator_site_visit: portfolio link activated; target_site
-
-Events use gtag event commands, transport_type=beacon, and explicit send_to. Added payloads omit answers, correctness, scores, health/treatment selections, search strings, query parameters, fragments and personal identifiers. Parameters are allowlisted. Measurement failures never block the interaction. Only the public GitHub Pages hostname sends these events.
-
-Verify event receipt with GA4 Realtime/DebugView. Browser tests check forwarding and payloads; they cannot prove GA ingestion. These changes do not mark key events or alter GA property settings.
+The previous direct tag, external page counter and custom event hooks have been removed. The quiz and 404 pages do not load the integration. See [計測仕様と移行記録](docs/analytics-events.md).
