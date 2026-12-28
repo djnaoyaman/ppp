@@ -4,13 +4,16 @@ const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('n
 const {chromium,webkit}=require('playwright');
 const site='ppp', prefix='/'+site+'/', origin='https://djnaoyaman.github.io';
 const base=origin+prefix,root=path.resolve(__dirname,'..'),key='mina:consent:'+site+':v1';
-const pages=[...fs.readFileSync(path.join(root,'sitemap.xml'),'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1].replace(/\/index\.html$/,'/')).filter(x=>x!==origin+'/ppp/quiz.html');
-const excluded=['404.html',...(site==='ppp'?['quiz.html']:Array.from({length:10},(_,i)=>'quiz-results/'+String(i+1).padStart(2,'0')+'.html'))];
+const pages=[...fs.readFileSync(path.join(root,'sitemap.xml'),'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1].replace(/\/index\.html$/,'/'));
+const cards=site==='ppp'?[]:Array.from({length:10},(_,i)=>base+'quiz-results/'+String(i+1).padStart(2,'0')+'.html');
+pages.push(...cards);
+const excluded=['404.html'];
 const script=fs.readFileSync(path.join(root,'mina.js'),'utf8');
 const registry=JSON.parse(script.match(/const routes=Object.freeze\((\{[\s\S]*?\})\);/)[1]);
-assert.equal(pages.length,site==='ppp'?45:4);
+assert.equal(pages.length,site==='ppp'?46:14);
 assert.deepEqual(Object.keys(registry).map(x=>origin+x).sort(),pages.slice().sort());
-assert.equal(new Set(Object.values(registry)).size,pages.length);
+for(const url of cards)assert.equal(registry[new URL(url).pathname],'card');
+assert.equal(new Set(Object.values(registry)).size,site==='ppp'?46:5);
 for(const url of [...pages,...excluded.map(f=>base+f)]) {
   const file=url.slice(base.length)||'index.html';
   const html=fs.readFileSync(path.join(root,file),'utf8');
@@ -46,7 +49,7 @@ const engine=process.env.BROWSER==='webkit'?webkit:chromium;
   const verify=async url=>{
     const data=await views();
     const route=new URL(url).pathname.replace(/\/index\.html$/,'/');
-    assert.deepEqual(data,[['page_view',{site_id:site,site_category:'lifestyle',content_group:'article',content_id:registry[route],page_location:base,page_title:'MINA / '+site,page_referrer:'',send_to:'G-H8FLV1B8H1'}]]);
+    assert.deepEqual(data,[['page_view',{site_id:site,site_category:'lifestyle',content_group:cards.includes(url)?'quiz':'article',content_id:registry[route],page_location:base,page_title:'MINA / '+site,page_referrer:'',send_to:'G-H8FLV1B8H1'}]]);
     assert.deepEqual(requests,[{url:'https://www.googletagmanager.com/gtm.js?id=GTM-5C8NB8QH',ref:undefined}]);
   };
   await go(base);await silent();
@@ -71,6 +74,11 @@ const engine=process.env.BROWSER==='webkit'?webkit:chromium;
   await tab.evaluate(k=>localStorage.setItem(k,'granted'),key);
   const fresh=async()=>{await tab.close();tab=await ctx.newPage();tab.setDefaultTimeout(9000)};
   for(const url of [...pages,base+'index.html']){await fresh();await go(url);await verify(url)}
+  await fresh();await go(base+'quiz.html');
+  await tab.locator('.quiz-opt').first().click();
+  await verify(base+'quiz.html');
+  await choose(false);await fresh();await go(base+'quiz.html');await silent();
+  await tab.evaluate(k=>localStorage.setItem(k,'granted'),key);
   for(const file of excluded){await fresh();await go(base+file);await silent()}
   await fresh();
   await go(base+'?q=private');await silent();

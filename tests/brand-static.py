@@ -26,6 +26,11 @@ for rel in paths:
   for block in json.loads((ROOT/'tests/share-insertions.json').read_text()).values():
    assert s.count(block)==1,'share insertion missing or duplicated'
    s=s.replace(block,'',1)
+ if rel=='quiz.html':
+  # Remove only the reviewed settings button before comparing the original body digest.
+  gate='    <button type="button" data-mina-settings>プライバシー設定</button>\n'
+  assert s.count(gate)==1
+  s=s.replace(gate,'',1)
  page=Page(s);old=contract['pages'][rel]
  assert page.canonical==old['canonical'],rel
  assert page.links==old['links'],rel
