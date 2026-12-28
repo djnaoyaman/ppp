@@ -13,9 +13,7 @@
   "loader": "mina.js",
   "legacy_tree": "c400b15d08fa3a5e43fdd721b88d4c0cfcbdf0e9",
   "legacy_id": "G-W4CTGEX355",
-  "non_tracking_public": [
-    "quiz.html"
-  ],
+  "non_tracking_public": [],
   "logos": {
     "assets/brand/ppp-wordmark-teal.svg": "b0c14dcb4761a706314114f0086bb745a4c11ff9"
   },
@@ -88,5 +86,6 @@
     "share-page.js",
     "manifest.json",
     "og/default.png"
-  ]
+  ],
+  "measured_noindex_cards": []
 }

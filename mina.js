@@ -48,7 +48,8 @@
     "/ppp/treatments/diet-restriction.html": "a042",
     "/ppp/treatments/hot-spring.html": "a043",
     "/ppp/treatments/stress-management.html": "a044",
-    "/ppp/clinics/higuchi-dental.html": "a045"
+    "/ppp/clinics/higuchi-dental.html": "a045",
+    "/ppp/quiz.html": "a046"
 });
   const root='/'+site+'/', preference='mina:consent:'+site+':v1';
   const disable='ga-disable-'+stream;
