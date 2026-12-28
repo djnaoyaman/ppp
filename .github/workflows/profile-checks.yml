@@ -1,7 +1,7 @@
 name: Author profile browser checks
 on:
   pull_request:
-    paths: ['**.html', 'styles.css', 'sitemap.xml', 'assets/brand/**', 'og/**', 'scripts/**', 'tests/brand*', 'tests/share*', 'share-page.js', 'share-page.css', '404.html', 'tests/crawl-metadata.py', 'profile.html', 'about.html', 'index.html', 'style.css', 'script.js', 'tests/profile-browser.cjs', '.github/workflows/profile-checks.yml']
+    paths: ['**.html', 'mina.css', 'mina.js', 'styles.css', 'sitemap.xml', 'assets/brand/**', 'og/**', 'scripts/**', 'tests/brand*', 'tests/share*', 'share-page.js', 'share-page.css', '404.html', 'tests/crawl-metadata.py', 'profile.html', 'about.html', 'index.html', 'style.css', 'script.js', 'tests/profile-browser.cjs', '.github/workflows/profile-checks.yml']
 permissions:
   contents: read
 jobs:
@@ -21,6 +21,9 @@ jobs:
       - run: npx playwright install --with-deps chromium
       - run: sudo apt-get install -y fonts-noto-cjk
       - run: |
+          # Mirror the project-prefixed paths without copying the public site.
+          mkdir ppp
+          ln -s ../mina.js ../mina.css ppp/
           python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/profile-http.log 2>&1 &
           python3 scripts/build_og_cards.py
           node scripts/render-og-cards.cjs

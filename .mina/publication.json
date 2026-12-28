@@ -1,0 +1,92 @@
+{
+  "version": "2.3.0",
+  "site_url": "https://djnaoyaman.github.io/ppp/",
+  "public_root": ".",
+  "source_mode": "static",
+  "analytics_mode": "consent",
+  "authority": "Static HTML files committed at the root are the release source. Preserve index policy, recovery documents, and existing QA.",
+  "source": [],
+  "exclude": [
+    "tests",
+    "scripts"
+  ],
+  "loader": "mina.js",
+  "legacy_tree": "c400b15d08fa3a5e43fdd721b88d4c0cfcbdf0e9",
+  "legacy_id": "G-W4CTGEX355",
+  "non_tracking_public": [
+    "quiz.html"
+  ],
+  "logos": {
+    "assets/brand/ppp-wordmark-teal.svg": "b0c14dcb4761a706314114f0086bb745a4c11ff9"
+  },
+  "required_files": [
+    "index.html",
+    "404.html",
+    "llms.txt",
+    "sitemap.xml",
+    "mina.js",
+    "mina.css",
+    "assets/brand/ppp-wordmark-teal.svg",
+    "about.html",
+    "about-ppp.html",
+    "clinics/higuchi-dental.html",
+    "categories/advanced.html",
+    "treatments/acupuncture.html",
+    "timeline.html",
+    "quiz.html",
+    "robots.txt",
+    "styles.css",
+    "share-page.css",
+    "share-page.js",
+    "manifest.json",
+    "og/default.png"
+  ],
+  "required_repo_files": [
+    ".github/workflows/profile-checks.yml",
+    "scripts/build_og_cards.py",
+    "scripts/og-card-source.json",
+    "scripts/og-render-lock.json",
+    "scripts/render-og-cards.cjs",
+    "tests/brand-browser.cjs",
+    "tests/brand-contract.json",
+    "tests/brand-static.py",
+    "tests/crawl-metadata.py",
+    "tests/profile-browser.cjs",
+    "tests/share-browser.cjs",
+    "tests/share-insertions.json",
+    "tests/share-static.py",
+    "tests/share-unit.cjs",
+    ".nojekyll",
+    ".github/workflows/mina-publication.yml"
+  ],
+  "samples": [
+    "about.html",
+    "about-ppp.html",
+    "clinics/higuchi-dental.html",
+    "categories/advanced.html",
+    "treatments/acupuncture.html",
+    "timeline.html",
+    "quiz.html",
+    "404.html"
+  ],
+  "live_samples": [
+    "404.html",
+    "llms.txt",
+    "mina.js",
+    "mina.css",
+    "assets/brand/ppp-wordmark-teal.svg",
+    "about.html",
+    "about-ppp.html",
+    "clinics/higuchi-dental.html",
+    "categories/advanced.html",
+    "treatments/acupuncture.html",
+    "timeline.html",
+    "quiz.html",
+    "robots.txt",
+    "styles.css",
+    "share-page.css",
+    "share-page.js",
+    "manifest.json",
+    "og/default.png"
+  ]
+}
