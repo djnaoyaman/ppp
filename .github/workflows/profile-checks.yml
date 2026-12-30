@@ -1,7 +1,8 @@
 name: Author profile browser checks
 on:
   pull_request:
-    paths: ['**.html', 'mina.css', 'mina.js', 'styles.css', 'sitemap.xml', 'assets/brand/**', 'og/**', 'scripts/**', 'tests/brand*', 'tests/share*', 'share-page.js', 'share-page.css', '404.html', 'tests/crawl-metadata.py', 'profile.html', 'about.html', 'index.html', 'style.css', 'script.js', 'tests/profile-browser.cjs', '.github/workflows/profile-checks.yml']
+  push:
+    branches: [main]
 permissions:
   contents: read
 jobs:
@@ -11,14 +12,76 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          fetch-depth: 0
           persist-credentials: false
+      - name: Route existing site QA without suppressing its required check
+        id: scope
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
+          HEAD_SHA: ${{ github.sha }}
+          NATIVE_PATHS: '["**.html","mina.css","mina.js","styles.css","sitemap.xml","assets/brand/**","og/**","scripts/**","tests/brand*","tests/share*","share-page.js","share-page.css","404.html","tests/crawl-metadata.py","profile.html","about.html","index.html","style.css","script.js","tests/profile-browser.cjs",".github/workflows/profile-checks.yml"]'
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$HEAD_SHA"
+          python3 .mina/risk.py --base "$BASE_SHA" --head "$HEAD_SHA"
+          python3 - <<'PY'
+          import fnmatch, json, os, subprocess
+          from pathlib import Path
+
+          def match(path, patterns):
+              # fnmatch matches '*' across separators, conservatively retaining every old path trigger.
+              return any(fnmatch.fnmatchcase(path, pattern) for pattern in patterns)
+
+          def run_native(level, changed, patterns):
+              if level not in (1, 2, 3, 4):
+                  raise ValueError(f'Invalid MINA tier: {level}')
+              return level >= 3 or any(match(path, patterns) for path in changed)
+
+          # Regression tests for relevant, irrelevant, nested and unknown/L4 cases.
+          assert run_native(1, ['profile.html'], ['profile.html'])
+          assert run_native(2, ['nested/page.html'], ['**.html'])
+          assert run_native(2, ['assets/brand/a/logo.webp'], ['assets/brand/**'])
+          assert run_native(3, ['other.css'], ['profile.html'])
+          assert run_native(4, ['unclassified'], ['profile.html'])
+          assert not run_native(2, ['unrelated.webp'], ['profile.html'])
+          try:
+              run_native(0, [], [])
+          except ValueError:
+              pass
+          else:
+              raise AssertionError('Invalid routing tier must fail')
+
+          base, head = os.environ['BASE_SHA'], os.environ['HEAD_SHA']
+          report = json.loads((Path(os.environ['RUNNER_TEMP']) / 'mina-risk.json').read_text())
+          if report['base'] != base or report['head'] != head or report['errors']:
+              raise RuntimeError('Native QA risk report is not the verified candidate')
+          patterns = json.loads(os.environ['NATIVE_PATHS'])
+          if not patterns or not all(isinstance(p, str) and p for p in patterns):
+              raise ValueError('Missing native QA path rules')
+          raw = subprocess.check_output(['git', 'diff', '--name-only', '--no-renames', '-z', base, head, '--'])
+          changed = [p.decode('utf-8') for p in raw.split(b'\0') if p]
+          if set(changed) != set(report['reasons']):
+              raise RuntimeError('Native QA changed paths do not match complete MINA classification')
+          required = run_native(report['level'], changed, patterns)
+          print(f"Native QA L{report['level']}, changed={len(changed)}, scope={required}")
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as out:
+              print('run=' + str(required).lower(), file=out)
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as out:
+              print(f"Native QA L{report['level']} / changed {len(changed)} / " + ('existing checks required' if required else 'no original path matched; MINA L1/L2 checks remain required'), file=out)
+          PY
       - run: python3 tests/crawl-metadata.py
+        if: steps.scope.outputs.run == 'true'
       - run: python3 tests/share-static.py
+        if: steps.scope.outputs.run == 'true'
       - uses: actions/setup-node@v4
+        if: steps.scope.outputs.run == 'true'
         with:
           node-version: '22'
       - run: npm install --no-save --package-lock=false playwright@1.56.1
+        if: steps.scope.outputs.run == 'true'
       - name: Prepare exact native Playwright 1.56.1 on Ubuntu 24.04
+        if: steps.scope.outputs.run == 'true'
         env:
           # Official Noble digest previously verified by the Sakanamushi and Youkai native checks.
           # Previous PPP native job 161779852650: Ubuntu 24.04, Chromium 141.0.7390.37 rev1194, FFmpeg1011.
@@ -55,13 +118,49 @@ jobs:
           console.log('Node', process.versions.node, 'Playwright', require('playwright/package.json').version);
           NODE
           printf 'MINA_NATIVE_NODE_ROOT=%s\nMINA_NATIVE_PW_IMAGE=%s\n' "$NODE_ROOT" "$IMAGE" >> "$GITHUB_ENV"
-      - name: Prepare the exact Japanese font package used by the reviewed card renderer
+      # Exact same Noble font version previously required by this native card renderer.
+      # Official checksum: https://packages.ubuntu.com/noble/all/fonts-noto-cjk/download
+      - name: Restore exact Ubuntu CJK font package
+        if: steps.scope.outputs.run == 'true'
+        uses: actions/cache@5a3ec84eff668545956fd18022155c47e93e2684 # v4.2.3
+        with:
+          path: ${{ runner.temp }}/mina-fonts-noto-cjk
+          key: noble-fonts-noto-cjk-20230817-repack1-3-7d64b985f6fe128c99eae5610d5c047338e572bdcfb2bb09736be01b824a7f6c
+      - name: Install and verify the same CJK font bytes
+        if: steps.scope.outputs.run == 'true'
+        shell: bash
         run: |
           set -euo pipefail
-          sudo apt-get update
-          sudo apt-get install -y fonts-noto-cjk=1:20230817+repack1-3
-          dpkg-query -W fonts-noto-cjk
+          source /etc/os-release
+          test "$VERSION_ID" = 24.04
+          start=$SECONDS
+          dir="$RUNNER_TEMP/mina-fonts-noto-cjk"
+          mkdir -p "$dir"
+          file="$dir/fonts-noto-cjk_20230817+repack1-3_all.deb"
+          digest=7d64b985f6fe128c99eae5610d5c047338e572bdcfb2bb09736be01b824a7f6c
+          if [ ! -f "$file" ]; then
+            for mirror in https://archive.ubuntu.com/ubuntu https://mirrors.kernel.org/ubuntu; do
+              if curl --fail --show-error --location --proto '=https' --proto-redir '=https' --connect-timeout 15 --max-time 90 --output "$file.partial" "$mirror/pool/main/f/fonts-noto-cjk/$(basename "$file")"; then
+                printf '%s  %s\n' "$digest" "$file.partial" | sha256sum --check
+                mv "$file.partial" "$file"
+                break
+              fi
+              rm -f "$file.partial"
+            done
+          fi
+          test -f "$file"
+          printf '%s  %s\n' "$digest" "$file" | sha256sum --check
+          test "$(dpkg-deb -f "$file" Package)" = fonts-noto-cjk
+          test "$(dpkg-deb -f "$file" Version)" = '1:20230817+repack1-3'
+          test "$(dpkg-deb -f "$file" Architecture)" = all
+          sudo dpkg -i "$file"
+          test "$(dpkg-query -W -f='${Version}' fonts-noto-cjk)" = '1:20230817+repack1-3'
+          test -z "$(dpkg --verify fonts-noto-cjk)"
+          fc-list :lang=ja family file | grep 'Noto.*CJK' > "$RUNNER_TEMP/mina-cjk-fonts.txt"
+          test -s "$RUNNER_TEMP/mina-cjk-fonts.txt"
+          echo "Verified CJK font preparation: $((SECONDS-start)) seconds"
       - name: Re-render and verify every existing native Chromium review
+        if: steps.scope.outputs.run == 'true'
         run: |
           set -euo pipefail
           # Mirror the project-prefixed paths without copying the public site.
@@ -131,7 +230,7 @@ jobs:
           print('Verified all 41 reviewed PNG hashes; only 41 expected temporary SVGs were generated.')
           PY
       - uses: actions/upload-artifact@v4
-        if: always()
+        if: always() && steps.scope.outputs.run == 'true'
         with:
           name: author-profile-screenshots
           path: test-artifacts/
