@@ -113,7 +113,23 @@ jobs:
           TEST
           # A successful run may not silently regenerate different public files.
           git diff --exit-code -- og
-          test -z "$(git ls-files --others --exclude-standard -- og)"
+          # The pre-existing vector generator deliberately creates untracked
+          # working SVGs under og/source; they are not public source files.
+          # Enumerate exactly those known intermediates, not an open exception.
+          python3 - <<'PY'
+          import hashlib, json, subprocess
+          from pathlib import Path
+          lock = json.loads(Path('scripts/og-render-lock.json').read_text())
+          assert len(lock) == 41
+          tracked = set(subprocess.check_output(['git','ls-files','-z','--','og']).decode().strip('\0').split('\0'))
+          assert tracked == set(lock), (tracked-set(lock), set(lock)-tracked)
+          expected = {'og/source/'+Path(name).stem+'.svg' for name in lock}
+          untracked = set(subprocess.check_output(['git','ls-files','--others','--exclude-standard','-z','--','og']).decode().strip('\0').split('\0'))
+          assert untracked == expected, (untracked-expected, expected-untracked)
+          for name, digest in lock.items():
+              assert hashlib.sha256(Path(name).read_bytes()).hexdigest() == digest, name
+          print('Verified all 41 reviewed PNG hashes; only 41 expected temporary SVGs were generated.')
+          PY
       - uses: actions/upload-artifact@v4
         if: always()
         with:
